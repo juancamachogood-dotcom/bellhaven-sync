@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bellhaven · Ownership review</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg
+          width="32"
+          height="32"
+          viewBox="0 0 32 32"
+          fill="none"
+          aria-hidden="true"
+        >
+          <rect width="32" height="32" rx="9" fill="#85e6c6" />
+          <path
+            d="M7 25V12L16 6L25 12V25M13 25V17H19V25"
+            stroke="#153932"
+            stroke-linejoin="round"
+            stroke-width="2.6"
+          />
+        </svg>
+        <div>Bellhaven<small>Ownership review</small></div>
+      </div>
+      <nav aria-label="Views" id="tabs"></nav>
+      <button
+        id="refresh"
+        title="Refresh the website and CRM snapshots without CRM writes"
+      >
+        ↻ &nbsp; Refresh sources
+      </button>
+    </header>
+    <div id="notice" role="status" hidden></div>
+    <main>
+      <aside>
+        <div class="filters">
+          <div class="head">
+            <h2 id="title">Review queue</h2>
+            <span id="count"></span>
+          </div>
+          <div class="search">
+            <input
+              id="query"
+              type="search"
+              placeholder="Find a community…"
+              aria-label="Search communities"
+            />
+            <select id="filter" aria-label="Filter by change"></select>
+          </div>
+        </div>
+        <div id="list"></div>
+        <div id="snapshot"></div>
+      </aside>
+      <section id="panel" aria-label="Proposal details">
+        <div class="empty">Reading the local snapshot…</div>
+      </section>
+    </main>
+  </body>
+</html>

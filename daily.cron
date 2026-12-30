@@ -1,0 +1,3 @@
+# Local crontab, daily at 06:15. Supply BELLHAVEN_TOKEN through a private
+# environment file outside this repository, readable by your user only.
+15 6 * * * cd "$HOME/bellhaven-sync" && . "$HOME/.config/bellhaven.env" && export BELLHAVEN_TOKEN && .venv/bin/python audit.py --refresh >> daily.log 2>&1
